@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/vaultNameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="加密箱名称"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/passwordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="密码"
+        android:inputType="numberPassword"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/createVaultButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="创建加密箱"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/openVaultButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="打开加密箱"
+        android:layout_marginBottom="16dp" />
+
+    <LinearLayout
+        android:id="@+id/vaultListLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" />
+
+</LinearLayout>
